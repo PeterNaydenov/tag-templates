@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 
 
+# 1.5.1 - ( 2026-12-22)
+- [x] Typescript v.7.1.2;
+
+
+
 ## 1.5.0 - ( 2026-08-12 )
 
 ### Changed
