@@ -23,9 +23,9 @@
     "build": "rollup -c && tsc"
   },
   "devDependencies": {
-    "@rollup/plugin-commonjs": "^29.0.3",
-    "@rollup/plugin-node-resolve": "^16.0.3",
-    "@rollup/plugin-terser": "^1.0.2",
+    "@rollup/plugin-commonjs": "^29.1.2",
+    "@rollup/plugin-node-resolve": "^16.1.0",
+    "@rollup/plugin-terser": "^1.1.0",
     "@vitest/coverage-v8": "^5.1.2",
     "rollup": "^5.2.1",
     "typescript": "^7.0.2",
